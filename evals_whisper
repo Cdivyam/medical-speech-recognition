@@ -1,0 +1,68 @@
+Device set to use cuda:0
+/mnt/disk2/divyam_temp/msr/msr_env/lib/python3.12/site-packages/transformers/models/whisper/generation_whisper.py:573: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Evaluating (long-form) with chunking…
+data/MSTI-00----whisperb-msti-primock
+validation WER (%): 17.63 | CER (%): 10.78
+preds                                    refs
+i m feeling nauseous                     i m feeling nauseous
+my stomach aches whe                     my stomach aches whe
+test WER (%): 5.34 | CER (%): 2.40
+preds                                    refs
+the severe pain in t                     the severe pain in t
+there is pain in the                     there is pain in the
+================================================== 
+
+Device set to use cuda:0
+/mnt/disk2/divyam_temp/msr/msr_env/lib/python3.12/site-packages/transformers/models/whisper/generation_whisper.py:573: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Evaluating (long-form) with chunking…
+data/MSTI-00----whisper-base-msti
+validation WER (%): 2.61 | CER (%): 1.56
+preds                                    refs
+i m feeling nauseous                     i m feeling nauseous
+my stomach aches whe                     my stomach aches whe
+test WER (%): 0.50 | CER (%): 0.22
+preds                                    refs
+the severe pain in t                     the severe pain in t
+there is pain in the                     there is pain in the
+================================================== 
+
+Device set to use cuda:0
+/mnt/disk2/divyam_temp/msr/msr_env/lib/python3.12/site-packages/transformers/models/whisper/generation_whisper.py:573: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Evaluating (long-form) with chunking…
+data/MSTI-00----openai/whisper-base
+validation WER (%): 11.95 | CER (%): 7.30
+preds                                    refs
+i m feeling nauseous                     i m feeling nauseous
+my stomach aches whe                     my stomach aches whe
+test WER (%): 3.57 | CER (%): 1.48
+preds                                    refs
+the severe pain in t                     the severe pain in t
+there is pain in the                     there is pain in the
+================================================== 
+
+Device set to use cuda:0
+/mnt/disk2/divyam_temp/msr/msr_env/lib/python3.12/site-packages/transformers/models/whisper/generation_whisper.py:573: FutureWarning: The input name `inputs` is deprecated. Please make sure to use `input_features` instead.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+You seem to be using the pipelines sequentially on GPU. In order to maximize efficiency please use a dataset
+Evaluating (long-form) with chunking…
+data/MSTI-00----whisper-base-primock
+validation WER (%): 25.85 | CER (%): 17.38
+preds                                    refs
+i m feeling nauseous                     i m feeling nauseous
+my stomach aches whe                     my stomach aches whe
+test WER (%): 9.90 | CER (%): 4.63
+preds                                    refs
+the severe pain in t                     the severe pain in t
+there is pain in the                     there is pain in the
+================================================== 
+

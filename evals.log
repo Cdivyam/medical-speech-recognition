@@ -1,0 +1,111 @@
+Na0s/Primock_med----whisperb-msti-primock
+validation WER (%): 21.15
+test WER (%): 23.39
+================================================== 
+
+Na0s/Primock_med----whisper-base-primock
+validation WER (%): 19.40
+test WER (%): 21.48
+================================================== 
+
+Na0s/Primock_med----whisper-base-msti
+validation WER (%): 35.38
+test WER (%): 35.13
+================================================== 
+
+Na0s/Primock_med----openai/whisper-base
+validation WER (%): 30.86
+test WER (%): 31.15
+==================================================
+==================================================
+
+data/MSTI-00----whisperb-msti-primock
+validation WER (%): 17.63
+test WER (%): 5.34
+================================================== 
+
+data/MSTI-00----whisper-base-primock
+validation WER (%): 25.85
+test WER (%): 9.90
+================================================== 
+
+data/MSTI-00----whisper-base-msti
+validation WER (%): 2.61 | CER (%): 1.56
+test WER (%): 0.50
+
+
+FOR gpt5nano
+validation+gpt-5-nano WER (%): 6.38 | CER (%): 3.32
+test+gpt-5-nano WER (%): 4.64 | CER (%): 1.96
+==================================================
+
+FOR gpt41nano
+validation+gpt-4.1-nano WER (%): 6.45 | CER (%): 3.23
+test+gpt-4.1-nano WER (%): 4.88 | CER (%): 2.01
+==================================================
+==================================================
+
+data/MSTI-00----openai/whisper-base
+validation WER (%): 11.95
+test WER (%): 3.57
+
+FOR gpt5nano
+validation+gpt-5-nano WER (%): 12.96 | CER (%): 8.37
+test+gpt-5-nano WER (%): 5.41 | CER (%): 2.50
+
+FOR gpt41nano
+validation+gpt-4.1-nano WER (%): 14.43 | CER (%): 9.60
+test+gpt-4.1-nano WER (%): 5.87 | CER (%): 2.85
+================================================== 
+
+
+
+
+
+
+
+data/MSTI-00/----facebook/wav2vec2-base-960h
+validation WER (%): 21.01 | CER (%): 11.03
+test WER (%): 10.06 | CER (%): 3.62
+
+FOR gpt5nano
+validation+gpt-5-nano WER (%): 18.50 | CER (%): 11.71
+test+gpt-5-nano WER (%): 6.99 | CER (%): 3.36
+
+FOR gpt41nano
+validation+gpt-4.1-nano WER (%): 19.44 | CER (%): 13.18
+test+gpt-4.1-nano WER (%): 7.26 | CER (%): 3.74
+==================================================
+
+data/MSTI-00/ ---- wav2vec2-960h-msti/
+validation WER (%): 15.89 | CER (%): 7.86
+test WER (%): 5.99 | CER (%): 1.91
+
+preds                                    refs
+the severe pain in the stomach i feel    the severe pain in the stomach i feel
+there is pain in the muscles i do not know cause there is pain in the muscles i do not know caused
+
+validation+gpt-5-nano WER (%): 14.08 | CER (%): 8.45
+test+gpt-5-nano WER (%): 6.10 | CER (%): 2.66
+
+validation+gpt-4.1-nano WER (%): 14.67 | CER (%): 9.13
+test+gpt-4.1-nano WER (%): 6.45 | CER (%): 2.86
+==================================================
+
+Na0s/Primock_med ---- facebook/wav2vec2-base-960h
+validation WER (%): 43.92 | CER (%): 23.14
+test WER (%): 45.55 | CER (%): 23.65
+
+preds                                    refs
+oh an shello uncle s                     ohh hello hello i m 
+good morning iam doc                     good morning i m doc
+==================================================
+
+Na0s/Primock_med ---- wav2vec2-960h-msti/
+validation WER (%): 51.53 | CER (%): 25.60
+test WER (%): 53.25 | CER (%): 26.34
+
+preds                                    refs
+oncen i untoscarityo                     ohh hello hello i m
+good morning i m doc                     good morning i m doc
+==================================================
